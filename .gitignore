@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+*.pot
+*.mo
+*.cache
+*.coverage
+coverage.xml
+htmlcov/
+.installed.cfg
+.env
+venv/
+.venv/
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Python virtualenv
+.env
+.venv
+venv
+ENV/
+env/
+
+# PyCharm
+.idea/
+
+# local settings
+local_settings.py
+
+# Sphinx
+docs/_build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
